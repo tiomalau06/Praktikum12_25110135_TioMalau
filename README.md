@@ -1,0 +1,2 @@
+# Praktikum12_25110135_TioMalau
+# Inventori Laboratorium  Nama: ISI_NAMA NIM: ISI_NIM Kelas: ISI_KELAS  ## Menjalankan 1. Nyalakan MySQL pada XAMPP; siapkan database dengan file di folder sql. 2. Salin config/database.example.properties menjadi config/database.properties, isi password lokal. 3. Buka proyek di NetBeans 8.2 (File > Open Project), pastikan JAR di lib terpasang di Libraries. 4. Run Project (F6), login dengan akun aplikasi.
